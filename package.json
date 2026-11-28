@@ -1,0 +1,1 @@
+{"description":"PriceProof — a Black Friday & Cyber Monday deal finder: 52 real deals, price-checked 28 Nov 2026, with honest verdicts and cross-store comparison.","engines":{"node":">=22"},"name":"priceproof-black-friday-deal-finder","private":true,"scripts":{"build":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
